@@ -1,16 +1,21 @@
-# React + Vite
+# BookHive — Digital Library
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React/Vite digital-library prototype with a sign-in route and planned library views for browsing, searching, viewing book details, and managing a profile.
 
-Currently, two official plugins are available:
+## Current status
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This repository is an unfinished frontend prototype and is not ready to run from a clean checkout. The default branch has an entry-point mismatch: `index.html` loads `/src/main.jsx`, while `main.jsx` is at the repository root. The route setup also imports context, page, and layout modules that are not present in the current repository tree.
 
-## React Compiler
+The README describes the current code and does not claim those screens are complete or working. The app structure and missing modules need to be completed before the project can be demonstrated.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technology declared in the project
 
-## Expanding the ESLint configuration
+React, Vite, React Router, Firebase, Cloudinary, Tailwind CSS, and i18next.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project files
+
+The default branch currently includes the Vite configuration, root-level React entry files, styling, localization setup, and Firebase/Cloudinary integration modules.
+
+## Author
+
+Priyansh Kushwaha · [GitHub](https://github.com/priyansh-27)
